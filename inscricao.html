@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Experience 2027 - Inscrição</title>
+</head>
+<body>
+    <header>
+        <h1>Inscrição</h1>
+        <p>Inscreva-se para participar do Tech Experience 2027</p>
+    </header>
+
+    <nav>
+            <a href="index.html">Início</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="inscricao.html">Inscrição</a>
+            <a href="local.html">Local</a>
+            <a href="palestrantes.html">Palestrantes</a>
+            <a href="programacao.html">Programação</a>
+    </nav>
+
+    <section>
+    <h1>Orientações para Inscrição</h1>
+
+
+
+                <details>
+            <summary>clique aqui para abrir</summary>
+                    <dialog open>
+                            <h2>Inscrição</h2>
+                            <p>Insira seus dados para se inscrever no evento.</p>
+                    </dialog>
+    </details>
+
+                
+    </section>
+
+     <form action="#" method="post">
+
+            <fieldset>
+
+                <legend>
+                    <strong>Dados Pessoais</strong>
+                </legend>
+
+                <p>
+
+                    <label for="nome">
+                        Nome Completo *
+                    </label>
+
+
+    <h2>Nome Completo</h2>
+            <input type="text" name="nome" id="nome" placeholder="Digite seu nome completo">
+
+            <h3>E-mail</h3>
+            <input type="email" name="email" id="email" placeholder="Digite seu e-mail">
+
+            <h3>Telefone</h3>
+            <input type="text" name="telefone" id="telefone" placeholder="Digite seu telefone">
+
+            <h3>CPF</h3>
+            <input type="text" name="cpf" id="cpf" placeholder="Digite seu CPF">
+
+            <h3>CEP</h3>
+            <input type="text" name="cep" id="cep" placeholder="Digite seu CEP">
+
+            <h3>Data de nascimento</h3>
+            <input type="date" name="data_nascimento" id="data_nascimento">
+
+            <h3>Instituição de Ensino</h3>
+            <input type="text" name="instituicao" id="instituicao" placeholder="Digite o nome da sua instituição de ensino">
+
+            <fieldset>
+
+                <legend>
+                    <strong>Informações Acadêmicas</strong>
+                </legend>
+
+                <p>
+
+                    <label for="curso">
+                        Curso *
+                    </label>
+
+                    <br>
+
+                    <select id="curso" name="curso" required>
+
+                        <option value="">
+                            Selecione seu curso...
+                        </option>
+
+                        <option value="computacao">
+                            Ciência da Computação
+                        </option>
+
+                        <option value="sistemas">
+                            Sistemas de Informação
+                        </option>
+
+                        <option value="ads">
+                            Análise e Desenvolvimento de Sistemas
+                        </option>
+
+                        <option value="engenharia">
+                            Engenharia de Software
+                        </option>
+
+                    </select>
+
+                </p>
+
+
+                <p>
+
+                    <strong>Período *</strong>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="manha"
+                        name="periodo"
+                        value="manha">
+
+                    <label for="manha">
+                        Manhã
+                    </label>
+
+
+                    <input
+                        type="radio"
+                        id="noite"
+                        name="periodo"
+                        value="noite">
+
+                    <label for="noite">
+                        Noite
+                    </label>
+
+                </p>
+
+
+                <p>
+
+                    <label for="chegada">
+                        Horário Previsto de Chegada
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="time"
+                        id="chegada"
+                        name="chegada"
+                        value="19:00">
+
+                </p>
+
+            </fieldset>
+
+
+            <br>
+
+
+            <fieldset>
+
+                <legend>
+                    <strong>Áreas de Interesse</strong>
+                </legend>
+
+                <p>
+                    <strong>
+                        Selecione os temas desejados:
+                    </strong>
+                </p>
+
+                <input
+                    type="checkbox"
+                    id="web"
+                    name="interesse"
+                    value="web">
+
+                <label for="web">
+                    Desenvolvimento Web
+                </label>
+
+
+                <input
+                    type="checkbox"
+                    id="ia"
+                    name="interesse"
+                    value="ia">
+
+                <label for="ia">
+                    Inteligência Artificial
+                </label>
+
+
+                <input
+                    type="checkbox"
+                    id="nuvem"
+                    name="interesse"
+                    value="nuvem">
+
+                <label for="nuvem">
+                    Computação em Nuvem
+                </label>
+
+
+                <input
+                    type="checkbox"
+                    id="seguranca"
+                    name="interesse"
+                    value="seguranca">
+
+                <label for="seguranca">
+                    Segurança da Informação
+                </label>
+
+
+                <p>
+
+                    <label for="atividade">
+                        <strong>
+                            Atividade de Maior Interesse
+                        </strong>
+                    </label>
+
+                    <br>
+
+                    <select id="atividade" name="atividade">
+
+                        <option>
+                            IA no desenvolvimento de software
+                        </option>
+
+                        <option>
+                            Construindo uma página Web sem frameworks
+                        </option>
+
+                        <option>
+                            Primeiros passos em computação em nuvem
+                        </option>
+
+                    </select>
+
+                </p>
+
+            </fieldset>
+
+
+            <br>
+
+
+            <fieldset>
+
+                <legend>
+                    <strong>Outras Informações</strong>
+                </legend>
+
+                <p>
+
+                    <label for="expectativa">
+                        O que você espera aprender no evento?
+                    </label>
+
+                    <br>
+
+                    <textarea
+                        id="expectativa"
+                        name="expectativa"
+                        rows="6"
+                        cols="100"
+                        placeholder="Escreva uma breve mensagem..."></textarea>
+
+                </p>
+
+
+                <p>
+
+                    <label for="comprovante">
+                        Comprovante Acadêmico (opcional)
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="file"
+                        id="comprovante"
+                        name="comprovante">
+
+                </p>
+
+
+                <p>
+
+                    <input
+                        type="checkbox"
+                        id="confirmacao"
+                        name="confirmacao"
+                        required>
+
+                    <label for="confirmacao">
+                        Confirmo que os dados informados são corretos.
+                    </label>
+
+                </p>
+
+            </fieldset>
+
+
+            <br>
+
+
+            <button type="submit">
+                Realizar Inscrição
+            </button>
+
+            &nbsp;
+
+            <button type="reset">
+                Limpar Formulário
+            </button>
+
+        </form>
+
+    </main>
+
+    <hr>
+
+    <footer align="center">
+
+        <p>
+            Tech Experience 2027 •
+            <a href="index.html">
+                Voltar para a página inicial
+            </a>
+        </p>
+
+    </footer>
+
+    
+</body>
+</html>
